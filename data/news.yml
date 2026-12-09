@@ -1,3 +1,13 @@
+- date: "December 2026"
+  title: "Online Research Talks at Princeton, Montréal, and Minnesota"
+  summary: "Ján Drgoňa gave three online talks for Princeton Plasma Physics Laboratory, Polytechnique Montréal, and the University of Minnesota. In the Montréal and Minnesota seminars, he showed how to train neural operator policies for systems governed by partial differential equations using differentiable predictive control."
+  type: "Talk"
+  links:
+    - label: "Minnesota seminar · November 17"
+      url: "https://cse.umn.edu/dsi/events/cse-dsi-machine-learning-seminar-jan-drgona-johns-hopkins"
+    - label: "Montréal seminar · November 20"
+      url: "https://www.gerad.ca/en/events/2487"
+
 - date: "November 2026"
   title: "Minisymposium presentation at SIAM MDS26"
   summary: "Pietro presented 'CINOC: Cardinality-Invariant Neural Operator Policies for Scalable PDE Control' in the 'LEADS: LEarning-Accelerated Domain Science' minisymposium at the SIAM Conference on Mathematics of Data Science."

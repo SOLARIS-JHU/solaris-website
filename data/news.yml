@@ -1,6 +1,6 @@
 - date: "December 2026"
   title: "Online Research Talks at Princeton, Montréal, and Minnesota"
-  summary: "Ján Drgoňa gave three online talks for Princeton Plasma Physics Laboratory, Polytechnique Montréal, and the University of Minnesota. In these seminars, Jan showed how to train neural operator policies for systems governed by partial differential equations using differentiable predictive control."
+  summary: "Ján gave three online talks for Princeton Plasma Physics Laboratory, Polytechnique Montréal, and the University of Minnesota. In these seminars, Jan showed how to train neural operator policies for systems governed by partial differential equations using differentiable predictive control."
   type: "Talk"
   links:
     - label: "Minnesota seminar · November 17"
